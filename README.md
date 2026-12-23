@@ -60,7 +60,15 @@ Pedang bisa terus ditingkatkan setelah level 15.
 
 Hindar tepat sebelum serangan mengenai kamu memberi gerak lambat dan tambahan tenaga.
 
-Kemajuan tersimpan di browser masing-masing pemain. Kalau data browser dihapus, kemajuannya ikut hilang.
+## Simpanan
+
+Game menyimpan sendiri di browser pemain, tanpa database dan tanpa akun: setiap beberapa detik, setiap mengalahkan monster, setiap belanja, dan saat browser ditutup. Yang tersimpan adalah level, poin, pedang, barang, gaya karakter, dan posisi terakhir. Misi yang sedang berjalan dimulai ulang.
+
+Simpanan hanya ada di browser dan alamat yang sama. Simpanan hilang kalau data browser dihapus, dan tidak bertahan di mode penyamaran. Untuk berjaga-jaga atau pindah HP, buka **Menu > Simpanan > Salin kode cadangan**, lalu di HP baru tempel kodenya dan tekan **Muat dari kode**.
+
+## Layar penuh
+
+Di Android, game masuk layar penuh saat tombol mulai ditekan. Kalau keluar, tekan ikon kotak di dekat tombol Menu. Di iPhone, tekan **Bagikan > Tambah ke Layar Utama**, lalu buka game dari ikonnya.
 
 ## Mengubah game
 
@@ -95,4 +103,4 @@ Bagian lain yang mudah diubah:
 
 ## Kebutuhan
 
-Browser yang mendukung WebGL2, misalnya Chrome, Edge, Firefox, atau Safari versi terbaru. Kalau terasa berat, buka **Menu > Kualitas gambar** dan pilih **Rendah**.
+Browser yang mendukung WebGL2, misalnya Chrome, Edge, Firefox, atau Safari versi terbaru. Kalau terasa berat, buka **Menu > Kualitas gambar** lalu turunkan. Ketajaman gambar juga turun sendiri sedikit saat HP kewalahan.
