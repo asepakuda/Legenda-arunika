@@ -223,4 +223,4 @@ Bagian lain yang mudah diubah:
 
 ## Kebutuhan
 
-Browser yang mendukung WebGL2, misalnya Chrome, Edge, Firefox, atau Safari versi terbaru. Kalau terasa berat, buka **Menu > Kualitas gambar** lalu turunkan. Ketajaman gambar juga turun sendiri sedikit saat HP kewalahan.
+Browser yang mendukung WebGL2, misalnya Chrome, Edge, Firefox, atau Safari versi terbaru. Di HP, game mengatur ketajaman dan efek sendiri supaya tetap lancar, terutama saat melawan raja raksasa. Kalau HP tetap kewalahan, gambar dibatasi 30 kali per detik supaya geraknya rata. Untuk hasil paling lancar, buka **Menu > Kualitas gambar**, lalu pilih **Paling ringan**.
