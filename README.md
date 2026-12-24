@@ -1,6 +1,6 @@
 # Langkah Senja
 
-RPG pertarungan 3D bergaya anime di hutan tanpa batas. Kamu mencabut pedang legenda di Kuil Pedang, melawan monster yang levelnya selalu di atasmu, lalu memakai poin misi untuk membangkitkan kekuatan pedang itu.
+RPG pertarungan 3D bergaya anime di lima dunia tanpa batas. Kamu mencabut pedang legenda di Kuil Pedang, melawan monster yang levelnya selalu di atasmu, lalu memakai poin misi untuk membangkitkan kekuatan pedang itu.
 
 Game ini berjalan langsung di browser HP dan komputer. Semua kode dan gambarnya ada di satu file, `index.html`, tanpa library tambahan dan tanpa proses build. Empat file kecil lainnya hanya dipakai supaya game bisa dipasang sebagai aplikasi.
 
@@ -26,7 +26,59 @@ Untuk membuat file APK, buka [pwabuilder.com](https://www.pwabuilder.com), tempe
 
 1. Ikuti panah ke Kuil Pedang, lalu tekan **Cabut pedang**.
 2. Ikuti panah misi. Setelah satu misi selesai, misi berikutnya datang sendiri. Tombol **Misi** berisi pilihan lain.
-3. Buka **Toko** untuk membeli karakter, meningkatkan senjata, serta membeli pakaian, wujud pedang, artefak, sayap, dan ramuan.
+3. Selesaikan 5 misi di satu dunia. Portal ke dunia berikutnya muncul di dekatmu. Dekati portalnya, lalu tekan tombol kuning.
+4. Buka **Toko** untuk membeli karakter, meningkatkan dan menempa senjata, memasang permata, serta membeli minyak, artefak, sayap, dan pakaian.
+
+## Lima dunia
+
+| Dunia | Suasana | Monster kecil dan sedang | Raja monster |
+| --- | --- | --- | --- |
+| 1. Hutan Senja | hutan, desa, kuil | Mata Satu, Arwah, Si Jangkung, Genderuwo, Iblis Akar | Raja Naga Purba dan enam raja lain |
+| 2. Kota Baja | kota modern, gedung, jalan raya | Serigala Bayangan, Kalajengking Baja, Iblis Ekor Sabit, Naga Tulang, Naga Zirah, Naga Lahar, Naga Tiga Kepala, Penjaga Menara | Raja Api Biru, tingginya 50 kali kamu |
+| 3. Gurun Kuno | bukit pasir, oase, piramida | Hantu Pasir, Kalajengking Pasir, Buas Duri, Cacing Gurun, Prajurit Sengat, Tudung Mata, Arwah Badai, Singa Sengat, Pejalan Tulang | Penelan Gurun, Surai Badai, dan Kaisar Pasir, masing-masing 100 kali tinggimu |
+| 4. Lembah Beku | salju, danau beku, kristal es | Sulur Bermata, Rahang Retak, Capit Malam, Algojo Beku, Sabit Jurang, Naga Rawa | Cakar Guntur, Gajah Benteng, Bayang Merah, Raja Naga Safir, Naga Petir Putih, dan Naga Kristal, masing-masing 100 kali tinggimu |
+| 5. Kawah Api | tanah hitam, sungai lava | Ksatria Bara, Iblis Bara Emas, Singa Lahar, Golem Lelehan, Kera Magma | Rangka Membara, Titan Arang, Titan Rubi, Iblis Kawah, Raja Pedang Lahar, Raksasa Ungu, Penyihir Api, Titan Mahkota, dan Cakar Merah, masing-masing 100 kali tinggimu |
+
+Hadiah misi 15% lebih besar di tiap dunia berikutnya. Dunia yang sudah terbuka bisa dikunjungi kapan saja: ketuk peta kecil, pilih dunianya, lalu tekan **Panggil portal**. Portal tetap juga berdiri di gerbang tiap dunia.
+
+### Raja Api Biru
+
+Raja Kota Baja lebih tinggi dari semua gedung. Serang kakinya. Lingkaran merah menunjukkan tempat yang akan diserang, jadi segera pindah. Saat tanah bergetar, lompat atau hindar sebelum gelombangnya sampai. Gedung yang terinjak akan runtuh. Ukurannya bisa diubah lewat `raksasa` di `CONFIG`.
+
+### Tiga raja Gurun Kuno
+
+Penelan Gurun, Surai Badai, dan Kaisar Pasir muncul bergantian tiap misi raja. Badan Penelan Gurun terkubur di pasir, jadi serang tepi badannya. Dua raja lainnya diserang di kakinya. Mereka juga memanggil puting beliung pasir yang mengejarmu beberapa detik. Lari ke samping untuk lolos. Ukurannya bisa diubah lewat `raksasaGurun` di `CONFIG`.
+
+### Enam raja Lembah Beku
+
+Raja muncul bergantian tiap misi raja. Panel **Misi** selalu menawarkan satu raja lain, jadi kamu bisa memilih lawan. Beberapa raja memanggil petir yang menyambar berderet, dan para naga menyemburkan napas es dari satu sisi ke sisi lain. Lingkaran merah menunjukkan tempat yang akan kena. Pohon dan batu yang terinjak ikut rebah. Ukurannya bisa diubah lewat `raksasaBeku` di `CONFIG`.
+
+### Sembilan raja Kawah Api
+
+Di dunia ini tanda serangan berwarna biru supaya terlihat di atas lava. Beberapa raja merekahkan tanah, lalu lahar menyembur dari retakannya. Raja Pedang Lahar menyatu dengan gunung batunya, jadi serang tepi gunung itu dan lompat saat pedangnya menyapu. Penyihir Api melayang. Serang ujung jubahnya yang hampir menyentuh tanah. Ukurannya bisa diubah lewat `raksasaApi` di `CONFIG`.
+
+## Melawan raja monster
+
+Raja monster punya nyawa yang sangat banyak, jadi pertarungannya panjang.
+
+1. **Jurus ketiga** semua karakter memanggil senjata raksasa dari langit. Raja kehilangan sebagian nyawanya, lalu limbung beberapa detik. Selama limbung dia tidak menyerang dan lebih mudah dilukai. Tombolnya berkedip emas saat siap dan ada raja di dekatmu.
+2. **Zirah raja** muncul dua kali, saat nyawanya sekitar 72% dan 36%. Selama zirahnya aktif, serangan biasa hampir tidak terasa. Jurus ketiga langsung memecahkannya. Kalau dibiarkan, zirahnya pudar sendiri.
+3. **Murka** terjadi di bawah 36%. Raja menyerang beruntun.
+4. Kalau kamu terjatuh, raja memulihkan 6% nyawanya.
+
+Panjang pertarungan bisa diubah lewat `nyawaRaja` di `CONFIG`.
+
+## Misi
+
+Ada 17 jenis misi: membasmi monster, duel, melindungi desa, menyelamatkan warga, menghancurkan kristal, mengumpulkan benda, mengantar surat, mengalahkan raja, menghadang pasukan, bertahan di lingkaran, melawan jawara, menghancurkan sarang, menyalakan obor, mengejar pencuri, mencari harta, mengawal warga, dan berlomba lewat gerbang cahaya.
+
+Tiap dunia juga punya **12 kisah** yang berurutan, jadi semuanya ada 60. Hadiahnya 35% lebih besar. Kisah muncul sendiri di antara misi biasa dan bisa diambil dari panel **Misi**. Menamatkan semua kisah di satu dunia memberi bonus 800 sampai 1.600 poin.
+
+## Peta besar
+
+Ketuk peta kecil di pojok kanan atas. Geser untuk melihat sekeliling, cubit atau tekan + dan − untuk memperbesar. Peta menunjukkan desa, tempat istimewa, misi, portal, dan posisimu. Nama dunia di atas peta bisa ditekan untuk melihat peta dunia lain.
+
+## Monster
 
 Level kamu naik ke level monster yang kamu kalahkan. Setelah itu monster lain ikut menguat.
 
@@ -50,6 +102,21 @@ Angka itu naik sedikit seiring level pedang. Kalau nyawamu hampir habis, aura ke
 
 Pedang bisa terus ditingkatkan setelah level 15.
 
+## Barang untuk senjata
+
+Semua barang ini bekerja untuk senjata karakter mana pun.
+
+| Tab di Toko | Isi |
+| --- | --- |
+| Tempa | tujuh tempaan bertingkat: Mata Senjata, Gagang Kokoh, Ujung Panjang, Keseimbangan, Inti Aura, Pemecah Raja, Sarung Pelindung |
+| Tempa, bagian Roh senjata | Roh Lentera, Roh Pedang, Roh Perisai, Roh Naga Kecil. Satu roh menemanimu bertarung |
+| Permata | 12 permata. Tiga lubang di senjata terbuka di level 3, 8, dan 15 |
+| Ramuan | Batu Asah, Minyak Api, Minyak Beku, Minyak Petir, Minyak Suci, Gulungan Jurus, Jimat Pemecah, dan ramuan biasa |
+| Pedang | empat wujud baru untuk Senja: Taring Beku, Guntur Senja, Lidah Kawah, Mahkota Gerhana |
+| Artefak | empat artefak baru: Sarung Tangan Pendekar, Kalung Taring Raja, Jam Pasir Kuno, Cermin Pusaka |
+
+Waktu minyak berhenti selama toko atau menu terbuka. Minyak yang masih aktif hilang kalau game ditutup.
+
 ## Karakter
 
 Buka **Toko > Karakter**. Tekan **Lihat jurus** untuk mencoba tampilannya sebelum membeli. Karakter yang sudah dibeli bisa diganti kapan saja. Level senjata berlaku untuk semua karakter.
@@ -67,6 +134,16 @@ Buka **Toko > Karakter**. Tekan **Lihat jurus** untuk mencoba tampilannya sebelu
 
 Tiap karakter punya tiga jurus (level senjata 3, 6, dan 10) dan satu jurus puncak (level 15). Pakaian, rambut, dan wujud pedang di toko hanya untuk Senja, karakter awalmu. Tebal aura bisa diatur di **Menu > Tebal aura**.
 
+## Mengatur tombol
+
+Buka **Menu > Tombol**. Geser **Ukuran** dan **Opacity** untuk mengubah semua tombol. Ketuk satu tombol untuk mengatur ukurannya sendiri, atau geser untuk memindahkannya. Letak untuk HP tegak dan mendatar disimpan terpisah. **Kembalikan awal** mengembalikan semuanya.
+
+## Suara
+
+Tiap jurus punya bunyi sendiri, dan karakter menyebut nama jurusnya. Tiap jenis monster juga punya suara sendiri. NPC mengobrol satu sama lain. Suaranya makin pelan saat kamu menjauh dan hilang di jarak sekitar 14 meter, dan teksnya tampil di bawah layar. Musik, pertarungan, karakter, dan obrolan bisa diatur terpisah di **Menu > Suara**.
+
+Obrolan dan suara karakter memakai suara bahasa Indonesia bawaan HP. Kalau HP belum punya, NPC bergumam saja dan karakter diam. Langkah memasangnya ada di **Menu > Suara > Cara memasang suara Indonesia**. Tombol **Coba suara obrolan** di sana menunjukkan apakah suaranya sudah siap.
+
 ## Kontrol
 
 | Aksi | HP | Keyboard dan mouse |
@@ -82,12 +159,13 @@ Tiap karakter punya tiga jurus (level senjata 3, 6, dan 10) dan satu jurus punca
 | Ramuan | tombol botol | Q |
 | Ambil, serahkan, sapa | tombol kuning yang muncul | E |
 | Misi, Toko, Menu | tombol di bawah peta | M, B, Esc |
+| Peta besar | ketuk peta kecil | P |
 
 Hindar tepat sebelum serangan mengenai kamu memberi gerak lambat dan tambahan tenaga.
 
 ## Simpanan
 
-Game menyimpan sendiri di browser pemain, tanpa database dan tanpa akun: setiap beberapa detik, setiap mengalahkan monster, setiap belanja, dan saat browser ditutup. Yang tersimpan adalah level, poin, pedang, barang, gaya karakter, dan posisi terakhir. Misi yang sedang berjalan dimulai ulang.
+Game menyimpan sendiri di browser pemain, tanpa database dan tanpa akun: setiap beberapa detik, setiap mengalahkan monster, setiap belanja, dan saat browser ditutup. Yang tersimpan adalah level, poin, pedang, tempaan, permata, kisah, barang, gaya karakter, letak tombol, dunia yang terbuka, dan posisi terakhir. Misi yang sedang berjalan dimulai ulang.
 
 Simpanan hanya ada di browser dan alamat yang sama. Simpanan hilang kalau data browser dihapus, dan tidak bertahan di mode penyamaran. Untuk berjaga-jaga atau pindah HP, buka **Menu > Simpanan > Salin kode cadangan**, lalu di HP baru tempel kodenya dan tekan **Muat dari kode**.
 
@@ -108,8 +186,14 @@ const CONFIG = {
   jarakTempat: 240,      // jarak rata-rata antar desa, reruntuhan, altar (meter)
   jarakPandang: 5,       // berapa petak hutan yang dimuat ke tiap arah
   monsterLiar: 9,        // jumlah monster yang berkeliaran di sekitar pemain
-  poinMisi: 90,          // dasar hadiah poin tiap misi
+  poinMisi: 130,         // dasar hadiah poin tiap misi
+  raksasa: 50,           // raja Kota Baja: berapa kali tinggi pemain
+  raksasaGurun: 100,     // tiga raja Gurun Kuno: berapa kali tinggi pemain
+  raksasaBeku: 100,      // enam raja Lembah Beku: berapa kali tinggi pemain
+  raksasaApi: 100,       // sembilan raja Kawah Api: berapa kali tinggi pemain
+  misiDunia: 5,          // berapa misi untuk membuka portal ke dunia berikutnya
   sulit: 1.0,            // 0.7 lebih mudah, 1.3 lebih sulit
+  nyawaRaja: 5.4,        // nyawa raja monster; makin besar makin lama dikalahkan
   lamaHari: 540,         // detik untuk satu putaran siang > senja > malam
   benih: 20261223        // ganti angka ini untuk dunia yang berbeda
 };
@@ -123,13 +207,19 @@ Bagian lain yang mudah diubah:
 - `TEBAL_AURA`: pilihan tebal aura
 - `WUJUD`: tampilan dan warna aura pedang
 - `ARTEFAK`, `SAYAP`: barang, efek, harga, dan warna aura
+- `TEMPA`, `PERMATA`, `ROH`, `MINYAK`: barang untuk senjata
 - `HARGA_BAJU`, `HARGA_TUBUH`, `hargaPedang`: harga di toko
-- `RAGAM`: nama, ukuran, dan warna monster
+- `RAGAM`, `RAGAM_D`: nama, ukuran, dan warna monster di tiap dunia
 - `BENTUK`: bentuk tiap jenis monster
 - `HP_KELAS`, `LUKA_KELAS`, `RASIO`: nyawa, serangan, dan selisih level tiap ukuran monster
 - `buatMisi`: jenis dan isi misi
-- `UCAPAN`: kalimat NPC
-- `BIOMA`: warna dan jenis pohon tiap hutan
+- `CERITA_M`: kisah tiap dunia
+- `OBROLAN`, `UCAPAN`, `UCAPAN_D`: kalimat NPC
+- `DUNIA_DATA`: nama, warna, dan isi tiap dunia
+- `RESEP`: suara tebasan dan monster
+- `JURUS_S`: bunyi tiap jurus
+- `SERUAN`: kata-kata pendek tiap karakter saat bertarung
+- `TATA`: ukuran dan letak bawaan tombol
 
 ## Kebutuhan
 
