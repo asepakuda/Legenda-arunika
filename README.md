@@ -57,16 +57,38 @@ Raja muncul bergantian tiap misi raja. Panel **Misi** selalu menawarkan satu raj
 
 Di dunia ini tanda serangan berwarna biru supaya terlihat di atas lava. Beberapa raja merekahkan tanah, lalu lahar menyembur dari retakannya. Raja Pedang Lahar menyatu dengan gunung batunya, jadi serang tepi gunung itu dan lompat saat pedangnya menyapu. Penyihir Api melayang. Serang ujung jubahnya yang hampir menyentuh tanah. Ukurannya bisa diubah lewat `raksasaApi` di `CONFIG`.
 
+## Waktu mengikuti jam sungguhan
+
+Suasana di game sama dengan jam di tempatmu: fajar, pagi, siang, sore, senja, dan malam. Saat pertama kali bermain, game bertanya **Kamu orang mana?** Jawab dengan nama pulau, provinsi, kota, atau suku, misalnya `Jawa`, `Sulawesi`, `Medan`, atau `orang Sunda`.
+
+| Daerah | Waktu | Contoh |
+| --- | --- | --- |
+| Sumatra, Jawa, Madura, Kalimantan Barat, Kalimantan Tengah | WIB | 15.00 |
+| Bali, Nusa Tenggara, Sulawesi, Kalimantan Selatan, Timur, dan Utara | WITA | 16.00 |
+| Maluku dan Papua | WIT | 17.00 |
+
+- Salah ketik sedikit masih dikenali.
+- Kalau jawabannya Kalimantan, game bertanya lagi bagian mana, karena Kalimantan punya dua waktu.
+- Nama yang tidak ada di daftar dijawab jujur, dan waktunya tidak diubah.
+- Kalau tidak mau menyebutkan, tekan **Pakai WIB saja**.
+- Jam matahari terbit dan terbenam juga menyesuaikan daerahnya. Di Aceh hari gelap lebih lambat daripada di Jakarta, walaupun sama-sama WIB.
+
+Jawabannya bisa diganti lewat **Menu > Waktu**. Di sana ada juga pilihan **Berputar cepat** dan suasana yang tetap, misalnya selalu malam. Jam diambil dari jam HP, jadi pastikan jam HP benar.
+
 ## Melawan raja monster
 
 Raja monster punya nyawa yang sangat banyak, jadi pertarungannya panjang.
 
-1. **Jurus ketiga** semua karakter memanggil senjata raksasa dari langit. Raja kehilangan sebagian nyawanya, lalu limbung beberapa detik. Selama limbung dia tidak menyerang dan lebih mudah dilukai. Tombolnya berkedip emas saat siap dan ada raja di dekatmu.
-2. **Zirah raja** muncul dua kali, saat nyawanya sekitar 72% dan 36%. Selama zirahnya aktif, serangan biasa hampir tidak terasa. Jurus ketiga langsung memecahkannya. Kalau dibiarkan, zirahnya pudar sendiri.
-3. **Murka** terjadi di bawah 36%. Raja menyerang beruntun.
-4. Kalau kamu terjatuh, raja memulihkan 6% nyawanya.
+Sebelum raja muncul, dunia menggelap dulu selama 3 sampai 5 detik. Matahari berubah jadi gerhana, awan hitam bergulung, kabut menebal, dan mata merah menyala di kejauhan. Musik biasa berhenti, diganti dengung rendah, detak jantung, bisikan, dan guntur. Detak jantungnya makin cepat saat raja murka atau nyawamu hampir habis. Tiap dunia punya warna gelapnya sendiri. Setelah raja kalah, langit terang lagi sesuai jam di daerahmu. Kerasnya musik diatur lewat **Menu > Suara > Musik**.
 
-Panjang pertarungan bisa diubah lewat `nyawaRaja` di `CONFIG`.
+1. **Semua serangan selalu sampai ke raja.** Kalau tebasan atau jurusmu tidak mengenai tubuhnya, sayatan cahaya tetap terbang ke raja dan mengurangi nyawanya. Lukanya sekitar setengah dari serangan yang kena langsung, jadi mendekat tetap lebih baik. Sisa nyawa raja ditulis dalam persen di bawah barnya.
+2. **Tombol petir** adalah serangan terdahsyat semua karakter. Kilat menyambar raja berkali-kali, lalu senjata raksasa jatuh dari langit. Raja kehilangan sekitar 20% nyawanya atau lebih, zirahnya hancur, lalu ia roboh beberapa detik. Selama badai petir kamu tidak bisa dilukai. Tombolnya terbuka di senjata level 15 dan bisa dipakai saat bar tenaga penuh. Bar itu terisi setiap kali seranganmu mengenai musuh.
+3. **Jurus 3** memanggil senjata raksasa dari langit. Raja kehilangan sekitar 5% nyawanya dan limbung sebentar.
+4. **Zirah raja** muncul dua kali, saat nyawanya sekitar 72% dan 36%. Selama zirahnya aktif, lukanya tinggal setengah. Tombol petir dan jurus 3 langsung memecahkannya. Kalau dibiarkan, zirahnya pudar sendiri.
+5. **Murka** terjadi di bawah 36%. Raja menyerang beruntun.
+6. Kalau kamu terjatuh, raja memulihkan 4% nyawanya.
+
+Kekuatannya bisa diubah di `CONFIG`: `nyawaRaja` (panjang pertarungan), `biasaRaja` (serangan biasa), `jurusRaja` (jurus), `sayatanRaja` (serangan yang tidak mengenai tubuh), dan `petirRaja` (tombol petir).
 
 ## Misi
 
@@ -193,8 +215,12 @@ const CONFIG = {
   raksasaApi: 100,       // sembilan raja Kawah Api: berapa kali tinggi pemain
   misiDunia: 5,          // berapa misi untuk membuka portal ke dunia berikutnya
   sulit: 1.0,            // 0.7 lebih mudah, 1.3 lebih sulit
-  nyawaRaja: 5.4,        // nyawa raja monster; makin besar makin lama dikalahkan
-  lamaHari: 540,         // detik untuk satu putaran siang > senja > malam
+  nyawaRaja: 5.0,        // nyawa raja monster; makin besar makin lama dikalahkan
+  biasaRaja: 3.1,        // berapa kali lebih kuat serangan biasa saat mengenai raja
+  jurusRaja: 1.5,        // berapa kali lebih kuat jurus saat mengenai raja
+  sayatanRaja: 0.5,      // luka serangan yang tidak mengenai tubuh raja (0.5 = setengahnya)
+  petirRaja: 0.20,       // bagian nyawa raja yang hilang sekali tombol petir ditekan
+  lamaHari: 540,         // detik untuk satu hari penuh, hanya untuk pilihan waktu Berputar cepat
   benih: 20261223        // ganti angka ini untuk dunia yang berbeda
 };
 ```
