@@ -25,7 +25,7 @@ Untuk membuat file APK, buka [pwabuilder.com](https://www.pwabuilder.com), tempe
 ## Cara bermain
 
 1. Ikuti panah ke Kuil Pedang, lalu tekan **Cabut pedang**.
-2. Ikuti panah misi. Setelah satu misi selesai, misi berikutnya datang sendiri. Tombol **Misi** berisi pilihan lain.
+2. Ikuti panah misi. Setelah satu misi selesai, misi berikutnya datang sendiri. Tombol tiga garis di dekat peta berisi **Misi**, **Toko**, dan **Menu**.
 3. Selesaikan 5 misi di satu dunia. Portal ke dunia berikutnya muncul di dekatmu. Dekati portalnya, lalu tekan tombol kuning.
 4. Buka **Toko** untuk membeli karakter, meningkatkan dan menempa senjata, memasang permata, serta membeli minyak, artefak, sayap, dan pakaian.
 
@@ -45,6 +45,8 @@ Tekan tombol **kuas**. Waktu melambat, lalu tarik satu jari di layar dan lepaska
 | Huruf V | Zaman Es | kristal es tumbuh, membekukan monster, lalu pecah | layar membeku | 42 |
 
 - Garis mendatar memotong mendatar, garis miring memotong miring, garis tegak membelah bangunan dan tanah.
+- Jangkauannya sampai sejauh yang terlihat: rumah dan monster sampai sekitar 300 meter, gedung dan gunung di ujung pandangan sampai sekitar 900 meter. Makin jauh sasarannya, makin besar ledakannya, dan kamera mendekat sebentar supaya hasilnya terlihat.
+- Saat menggambar, semua tombol hilang dan seluruh layar bisa dipakai. Contoh bentuk di pinggir atas juga hilang begitu jarimu menyentuh layar.
 - Tinta penuh 100 dan terisi lagi sekitar 6 setiap detik. Sisanya terlihat di tombol kuas.
 - Kalau ada monster di dalam gambar, serangannya mengarah ke monster itu. Kalau tidak ada, ke rumah atau tanah di bawah gambarmu.
 - Raja ikut terluka. Di tingkat Galaxy, gambar tidak memecahkan zirah raja, hanya mempersingkatnya.
@@ -217,6 +219,8 @@ Tiap karakter punya tiga jurus (level senjata 3, 6, dan 10) dan satu jurus punca
 
 ## Mengatur tombol
 
+Supaya layar lega, tombol jurus meredup kalau tidak ada musuh. Tombol petir muncul saat tenaganya penuh, dan tombol ramuan muncul saat nyawamu di bawah 80%.
+
 Buka **Menu > Tombol**. Geser **Ukuran** dan **Opacity** untuk mengubah semua tombol. Ketuk satu tombol untuk mengatur ukurannya sendiri, atau geser untuk memindahkannya. Letak untuk HP tegak dan mendatar disimpan terpisah. **Kembalikan awal** mengembalikan semuanya.
 
 ## Suara
@@ -240,7 +244,7 @@ Obrolan dan suara karakter memakai suara bahasa Indonesia bawaan HP. Kalau HP be
 | Ramuan | tombol botol | Q |
 | Menggambar di layar | tombol kuas, lalu tarik jari | G, lalu tarik mouse |
 | Ambil, serahkan, sapa | tombol kuning yang muncul | E |
-| Misi, Toko, Menu | tombol di bawah peta | M, B, Esc |
+| Misi, Toko, Menu | tombol tiga garis di dekat peta | M, B, Esc |
 | Peta besar | ketuk peta kecil | P |
 
 Hindar tepat sebelum serangan mengenai kamu memberi gerak lambat dan tambahan tenaga.
