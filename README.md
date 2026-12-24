@@ -29,6 +29,32 @@ Untuk membuat file APK, buka [pwabuilder.com](https://www.pwabuilder.com), tempe
 3. Selesaikan 5 misi di satu dunia. Portal ke dunia berikutnya muncul di dekatmu. Dekati portalnya, lalu tekan tombol kuning.
 4. Buka **Toko** untuk membeli karakter, meningkatkan dan menempa senjata, memasang permata, serta membeli minyak, artefak, sayap, dan pakaian.
 
+## Menggambar di layar
+
+Tekan tombol **kuas**. Waktu melambat, lalu tarik satu jari di layar dan lepaskan. Bentuk yang kamu gambar langsung jadi serangan di tempat itu. Tombolnya muncul setelah kamu punya pedang.
+
+| Bentuk | Serangan | Kerusakan | Gaya layar | Tinta |
+|---|---|---|---|---|
+| Garis | Belah Langit | rumah, menara, pohon, dan gunung terbelah tepat di garismu, lalu bagian atasnya meluncur jatuh | dua warna, layar ikut terbelah | 26 |
+| Lingkaran | Matahari Jatuh | matahari membesar di langit lalu jatuh, meninggalkan kawah lava | garis manga hitam dan krem | 62 |
+| Segitiga | Gunung Bangkit | puncak batu menembus tanah dan melempar rumah | cetakan bertitik | 46 |
+| Kotak | Kubus Hampa | rumah dan pohon terangkat ke dalam kubus, lalu meledak | piksel biru dan merah muda | 50 |
+| Zigzag | Badai Petir | petir menyambar mengikuti bentuk gambarmu | warna terbalik | 42 |
+| Spiral | Pusaran Raya | tornado berjalan maju dan menerbangkan rumah | layar berputar | 50 |
+| Bintang | Hujan Bintang | bintang jatuh satu per satu lalu yang terbesar di tengah | malam ungu berkelip | 54 |
+| Huruf V | Zaman Es | kristal es tumbuh, membekukan monster, lalu pecah | layar membeku | 42 |
+
+- Garis mendatar memotong mendatar, garis miring memotong miring, garis tegak membelah bangunan dan tanah.
+- Tinta penuh 100 dan terisi lagi sekitar 6 setiap detik. Sisanya terlihat di tombol kuas.
+- Kalau ada monster di dalam gambar, serangannya mengarah ke monster itu. Kalau tidak ada, ke rumah atau tanah di bawah gambarmu.
+- Raja ikut terluka. Di tingkat Galaxy, gambar tidak memecahkan zirah raja, hanya mempersingkatnya.
+- Di luar angkasa, garis yang mengenai planet membuat planet itu hancur.
+- Bangunan dan gunung kembali utuh setelah kamu pindah dunia atau membuka ulang game.
+
+## Kota dan pegunungan
+
+Kelima dunia punya perumahan dengan gaya masing-masing. Empat dunia selain Kota Baja juga punya pegunungan yang bisa didaki, setinggi sampai sekitar 150 meter. Kota Baja tetap berupa kota gedung tinggi, sekarang dengan blok perumahan di antaranya.
+
 ## Lima dunia
 
 | Dunia | Suasana | Monster kecil dan sedang | Raja monster |
@@ -101,7 +127,7 @@ Bawaannya **Very Hard Ekstrem Galaxy**. Bisa diganti di Menu, bagian **Tingkat k
 | | Biasa | Very Hard Ekstrem Galaxy |
 |---|---|---|
 | Nyawa monster kecil dan sedang | normal | dua kali lipat, dan naik mengikuti seranganmu |
-| Nyawa raja | normal | tiga sampai sepuluh kali lipat, tergantung kekuatanmu |
+| Nyawa raja | normal | tiga sampai sebelas kali lipat, tergantung kekuatanmu |
 | Luka yang kamu terima | normal | hampir dua kali lipat |
 | Serangan monster | dua monster bergantian | empat monster sekaligus, lebih cepat |
 | Zirah raja | muncul dua kali | muncul empat kali |
@@ -212,6 +238,7 @@ Obrolan dan suara karakter memakai suara bahasa Indonesia bawaan HP. Kalau HP be
 | Jurus | tiga tombol di atas tombol serang | 1, 2, 3 |
 | Kekuatan dahsyat | tombol petir | R |
 | Ramuan | tombol botol | Q |
+| Menggambar di layar | tombol kuas, lalu tarik jari | G, lalu tarik mouse |
 | Ambil, serahkan, sapa | tombol kuning yang muncul | E |
 | Misi, Toko, Menu | tombol di bawah peta | M, B, Esc |
 | Peta besar | ketuk peta kecil | P |
