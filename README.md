@@ -75,6 +75,39 @@ Suasana di game sama dengan jam di tempatmu: fajar, pagi, siang, sore, senja, da
 
 Jawabannya bisa diganti lewat **Menu > Waktu**. Di sana ada juga pilihan **Berputar cepat** dan suasana yang tetap, misalnya selalu malam. Jam diambil dari jam HP, jadi pastikan jam HP benar.
 
+## Pertempuran Terakhir
+
+Penutup cerita. Terbuka setelah **5 misi selesai di setiap dunia** (jadi 25 misi). Tekan tombol **Misi**, lalu **Mulai** di kartu paling atas.
+
+1. **Di bumi.** Ke-26 raja dari lima dunia bangkit bersamaan. Kedelapan pendekar, termasuk yang belum dibeli, dan para warga bertarung di sampingmu.
+2. **Pindah ke luar angkasa.** Begitu 3 raja kalah, seorang raja memindahkan semua orang ke pecahan bulan yang melayang di luar angkasa. Raja yang tersisa ikut bertarung di sana. Gravitasinya rendah, jadi lompatanmu lebih tinggi.
+3. **Planet hancur.** Setiap 3 raja yang kalah, dan setiap kali tombol petir dipakai, satu planet retak lalu meledak. Pecahannya jatuh ke medan pertempuran, jadi jauhi lingkaran jingga. Ada tujuh planet.
+4. **Penutup.** Saat raja terakhir kalah, semua orang pulang ke bumi dan fajar terbit.
+
+Teman yang terjatuh bisa dibantu berdiri: dekati, lalu tekan tombol yang muncul. Tombol **Mundur** ada di panel Misi. Hadiahnya 10.000 poin dan pedang **Fajar Abadi**. Pertempuran ini boleh diulang, hadiah berikutnya 4.000 poin.
+
+## Mahkota Gerhana dan Skala Mutlak
+
+Kekuatan semua pedang di toko sekarang menyatu di **Mahkota Gerhana** (Toko, tab Pedang, 4.000 poin), dan pedang ini bisa dipakai semua karakter: serangan +90%, tebasannya membakar, membekukan, dan memanggil petir. Tiap beberapa detik semua pedang lain jatuh dari langit ke musuh. Kalau Fajar Abadi sudah kamu punya, kekuatannya ikut menyatu.
+
+Kalau yang memakainya **Kala**, terbuka **Skala Mutlak**: serangan +60%, semua jurus +40%, dan level atau zirah monster hampir tidak mengurangi lukanya. Kala memegang Mahkota Gerhana, sedangkan Sabit Gerhana melayang di punggungnya.
+
+Pertarungan Kala merusak alam di sekitarnya: pohon tumbang dan terlempar, tanah berlubang, hangus, dan retakannya menyala. Kerusakannya hilang saat kamu pindah dunia atau membuka ulang game.
+
+## Tingkat kesulitan
+
+Bawaannya **Very Hard Ekstrem Galaxy**. Bisa diganti di Menu, bagian **Tingkat kesulitan**.
+
+| | Biasa | Very Hard Ekstrem Galaxy |
+|---|---|---|
+| Nyawa monster kecil dan sedang | normal | dua kali lipat, dan naik mengikuti seranganmu |
+| Nyawa raja | normal | tiga sampai sepuluh kali lipat, tergantung kekuatanmu |
+| Luka yang kamu terima | normal | hampir dua kali lipat |
+| Serangan monster | dua monster bergantian | empat monster sekaligus, lebih cepat |
+| Zirah raja | muncul dua kali | muncul empat kali |
+| Tambahan | tidak ada | raja menjatuhkan hujan meteor dan membuka lubang hitam |
+| Poin dari monster | normal | dua kali lipat |
+
 ## Melawan raja monster
 
 Raja monster punya nyawa yang sangat banyak, jadi pertarungannya panjang.
@@ -82,9 +115,9 @@ Raja monster punya nyawa yang sangat banyak, jadi pertarungannya panjang.
 Sebelum raja muncul, dunia menggelap dulu selama 3 sampai 5 detik. Matahari berubah jadi gerhana, awan hitam bergulung, kabut menebal, dan mata merah menyala di kejauhan. Musik biasa berhenti, diganti dengung rendah, detak jantung, bisikan, dan guntur. Detak jantungnya makin cepat saat raja murka atau nyawamu hampir habis. Tiap dunia punya warna gelapnya sendiri. Setelah raja kalah, langit terang lagi sesuai jam di daerahmu. Kerasnya musik diatur lewat **Menu > Suara > Musik**.
 
 1. **Semua serangan selalu sampai ke raja.** Kalau tebasan atau jurusmu tidak mengenai tubuhnya, sayatan cahaya tetap terbang ke raja dan mengurangi nyawanya. Lukanya sekitar setengah dari serangan yang kena langsung, jadi mendekat tetap lebih baik. Sisa nyawa raja ditulis dalam persen di bawah barnya.
-2. **Tombol petir** adalah serangan terdahsyat semua karakter. Kilat menyambar raja berkali-kali, lalu senjata raksasa jatuh dari langit. Raja kehilangan sekitar 20% nyawanya atau lebih, zirahnya hancur, lalu ia roboh beberapa detik. Selama badai petir kamu tidak bisa dilukai. Tombolnya terbuka di senjata level 15 dan bisa dipakai saat bar tenaga penuh. Bar itu terisi setiap kali seranganmu mengenai musuh.
+2. **Tombol petir** adalah serangan terdahsyat semua karakter. Kilat menyambar raja berkali-kali, lalu senjata raksasa jatuh dari langit. Di tingkat Biasa raja kehilangan sekitar 20% nyawanya atau lebih, di tingkat Galaxy sekitar setengahnya, zirahnya hancur, lalu ia roboh beberapa detik. Selama badai petir kamu tidak bisa dilukai. Tombolnya terbuka di senjata level 15 dan bisa dipakai saat bar tenaga penuh. Bar itu terisi setiap kali seranganmu mengenai musuh.
 3. **Jurus 3** memanggil senjata raksasa dari langit. Raja kehilangan sekitar 5% nyawanya dan limbung sebentar.
-4. **Zirah raja** muncul dua kali, saat nyawanya sekitar 72% dan 36%. Selama zirahnya aktif, lukanya tinggal setengah. Tombol petir dan jurus 3 langsung memecahkannya. Kalau dibiarkan, zirahnya pudar sendiri.
+4. **Zirah raja** muncul dua kali di tingkat Biasa (saat nyawanya sekitar 72% dan 36%) dan empat kali di tingkat Galaxy. Selama zirahnya aktif, lukanya tinggal setengah. Tombol petir dan jurus 3 langsung memecahkannya. Kalau dibiarkan, zirahnya pudar sendiri.
 5. **Murka** terjadi di bawah 36%. Raja menyerang beruntun.
 6. Kalau kamu terjatuh, raja memulihkan 4% nyawanya.
 
@@ -154,7 +187,7 @@ Buka **Toko > Karakter**. Tekan **Lihat jurus** untuk mencoba tampilannya sebelu
 | Agni, Ksatria Kawah | Paling mahal | 11.000 | Pedang Kawah | serangan +85%, luka berkurang 20% |
 | Kala, Penjaga Gerhana | Paling mahal | 13.000 | Sabit Gerhana | serangan +100%, serangan memulihkan nyawa |
 
-Tiap karakter punya tiga jurus (level senjata 3, 6, dan 10) dan satu jurus puncak (level 15). Pakaian, rambut, dan wujud pedang di toko hanya untuk Senja, karakter awalmu. Tebal aura bisa diatur di **Menu > Tebal aura**.
+Tiap karakter punya tiga jurus (level senjata 3, 6, dan 10) dan satu jurus puncak (level 15). Pakaian, rambut, dan wujud pedang di toko hanya untuk Senja, karakter awalmu, kecuali Mahkota Gerhana yang bisa dipakai semua karakter. Tebal aura bisa diatur di **Menu > Tebal aura**.
 
 ## Mengatur tombol
 
